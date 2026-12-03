@@ -8,6 +8,14 @@ Wi-Fi or the host's hotspot, and all of them play the same song at the same mome
 - **Local only:** phones talk to each other only over the local network. Only the host needs
   internet, and only for YouTube.
 
+## Screenshots
+
+| Home | Party | Queue |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/home.jpg" width="250" alt="Home screen"> | <img src="docs/screenshots/party.jpg" width="250" alt="Party screen, now playing"> | <img src="docs/screenshots/queue.jpg" width="250" alt="Queue and autoplay"> |
+| **Search** | **Invite and hand over** | **Share from YouTube** |
+| <img src="docs/screenshots/search.jpg" width="250" alt="YouTube search"> | <img src="docs/screenshots/invite.jpg" width="250" alt="Invite friends, Make host"> | <img src="docs/screenshots/share.jpg" width="250" alt="Share sheet with SyncSpeaker"> |
+
 ## Install
 
 ```
