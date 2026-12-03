@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SyncSpeaker · Every phone. One speaker.</title>
+  <meta name="description" content="No speaker at the party? SyncSpeaker plays the same song on every Android phone in the room at the same moment, over Wi-Fi or a hotspot. Free download.">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta property="og:title" content="SyncSpeaker · Every phone. One speaker.">
+  <meta property="og:description" content="Every phone in the room plays the same song at the same moment. Free for Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/bricolage.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="SyncSpeaker home">
+    <span class="logo" aria-hidden="true"><i></i><i></i><i></i></span>syncspeaker
+  </a>
+  <nav class="links">
+    <a href="#how">How it works</a>
+    <a href="#features">Features</a>
+    <a href="#tech">The sync</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-sm" href="#download">Download</a>
+</header>
+
+<main>
+  <!-- ============================================================ HERO -->
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="live"></span>Free for Android · v1.0</p>
+      <h1>
+        <span class="h-line">Every phone.</span>
+        <span class="h-line accent">One speaker.</span>
+      </h1>
+      <p class="lede">No speaker at the party? Everyone already has one in their pocket. SyncSpeaker plays the same song on every phone at the same moment, so the whole room gets loud.</p>
+      <div class="cta">
+        <a class="btn btn-big" href="/SyncSpeaker-v1.0.apk" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+          Download for Android
+        </a>
+        <button class="btn btn-ghost" id="hear" type="button" aria-pressed="false">
+          <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+          <span>Hear it sync</span>
+        </button>
+      </div>
+      <p class="meta">APK · 9.6 MB · Android 8.0 or newer</p>
+    </div>
+
+    <div class="stage" id="stage" aria-label="Animated demo: five phones playing in sync">
+      <div class="phones" id="phones"></div>
+      <div class="readout" id="readout"><span class="r-dot"></span><span class="r-text">Phones joining…</span></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Wi-Fi or hotspot</span><b>✦</b><span>Under a millisecond apart</span><b>✦</b><span>Starts in about a second</span><b>✦</b><span>Gapless</span><b>✦</b><span>Autoplay</span><b>✦</b><span>Hand over the aux</span><b>✦</b><span>No sign-up</span><b>✦</b>
+      <span>Wi-Fi or hotspot</span><b>✦</b><span>Under a millisecond apart</span><b>✦</b><span>Starts in about a second</span><b>✦</b><span>Gapless</span><b>✦</b><span>Autoplay</span><b>✦</b><span>Hand over the aux</span><b>✦</b><span>No sign-up</span><b>✦</b>
+    </div>
+  </div>
+
+  <!-- ============================================================ HOW -->
+  <section class="section" id="how">
+    <p class="label reveal">How it works</p>
+    <h2 class="reveal">Three taps to a<br><span class="accent">louder room.</span></h2>
+
+    <div class="steps">
+      <article class="step reveal">
+        <div class="viz viz-queue" aria-hidden="true">
+          <div class="mini-head"><span>Queue · 4</span><span class="mini-pill">+ Add songs</span></div>
+          <div class="q-row q1"><i class="q-art a1"></i><div><b>Midnight Drive</b><span>Neon Avenue</span></div><span class="q-eq"><i></i><i></i><i></i></span></div>
+          <div class="q-row q2"><i class="q-art a2"></i><div><b>Golden Hour</b><span>The Weekenders</span></div></div>
+          <div class="q-row q3"><i class="q-art a3"></i><div><b>Paper Planes</b><span>Lumen</span></div></div>
+          <div class="q-row q4"><i class="q-art a4"></i><div><b>Slow Motion</b><span>Autoplay</span></div></div>
+          <div class="toast">Added: Paper Planes</div>
+        </div>
+        <span class="step-n">01</span>
+        <h3>Start a party</h3>
+        <p>One phone hosts. Search for songs, paste a link, pick files on the phone, or in YouTube tap <b>Share → SyncSpeaker</b> and keep browsing.</p>
+      </article>
+
+      <article class="step reveal">
+        <div class="viz viz-radar" aria-hidden="true">
+          <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+          <span class="host-dot"><svg viewBox="0 0 24 24"><path d="M7 15V9M12 18V6M17 15V9"/></svg></span>
+          <span class="guest g1">R</span><span class="guest g2">K</span><span class="guest g3">Z</span><span class="guest g4">D</span>
+        </div>
+        <span class="step-n">02</span>
+        <h3>Friends join</h3>
+        <p>Everyone connects to the same Wi-Fi or the host's hotspot and taps <b>Join a party</b>. The party just shows up. No accounts, no codes.</p>
+      </article>
+
+      <article class="step reveal">
+        <div class="viz viz-waves" aria-hidden="true">
+          <svg class="wave w1" viewBox="0 0 400 40" preserveAspectRatio="none"><path/></svg>
+          <svg class="wave w2" viewBox="0 0 400 40" preserveAspectRatio="none"><path/></svg>
+          <svg class="wave w3" viewBox="0 0 400 40" preserveAspectRatio="none"><path/></svg>
+          <span class="wave-line"></span>
+          <span class="wave-tag"><span class="wt-a">± 214 ms</span><span class="wt-b">± 0.3 ms</span></span>
+        </div>
+        <span class="step-n">03</span>
+        <h3>Play as one</h3>
+        <p>Every phone locks onto the host's clock and plays each beat at exactly the same moment. Five small speakers become one big one.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================================ FEATURES -->
+  <section class="section" id="features">
+    <p class="label reveal">Features</p>
+    <h2 class="reveal">Made for the party,<br><span class="accent">not the setup.</span></h2>
+
+    <div class="bento">
+      <article class="card card-share reveal">
+        <div class="share-sheet" aria-hidden="true">
+          <span class="sheet-title">Share</span>
+          <div class="sheet-row hl"><span class="sheet-icon"><svg viewBox="0 0 24 24"><path d="M7 15V9M12 18V6M17 15V9"/></svg></span><div><b>SyncSpeaker</b><span>Add to SyncSpeaker</span></div></div>
+          <div class="sheet-row"><span class="sheet-icon ghost"></span><div><b>Messages</b></div></div>
+          <div class="sheet-row"><span class="sheet-icon ghost"></span><div><b>Bluetooth</b></div></div>
+          <span class="tap"></span>
+        </div>
+        <h3>Queue songs without leaving YouTube</h3>
+        <p>Tap Share → SyncSpeaker on any video or playlist. It lands in the queue and you keep scrolling. No party running yet? This starts one.</p>
+      </article>
+
+      <article class="card card-handover reveal">
+        <div class="handover" aria-hidden="true">
+          <span class="ava a-left">A</span>
+          <span class="crown"><svg viewBox="0 0 24 24"><path d="M4 18h16l-1.5-9-4.5 4-2-6-2 6-4.5-4z"/></svg></span>
+          <span class="ava a-right">R</span>
+          <span class="ho-line"></span>
+        </div>
+        <h3>Hand over the aux</h3>
+        <p>Leaving early? Make someone else the host. They get the queue and carry on from the same second. Your phone stays in as a speaker.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg></span>
+        <h3>Starts in a second</h3>
+        <p>Songs stream as they play. Nothing to download first.</p>
+      </article>
+      <article class="card reveal">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1"/></svg></span>
+        <h3>Local network only</h3>
+        <p>Phones talk to each other directly. Guests don't use any data.</p>
+      </article>
+      <article class="card reveal">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5"/></svg></span>
+        <h3>Autoplay</h3>
+        <p>Queue running low? Similar songs get added so the music never stops.</p>
+      </article>
+      <article class="card reveal">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h6l2 2h10v10H3z"/></svg></span>
+        <h3>Your own music</h3>
+        <p>Play MP3, M4A, WAV and FLAC files straight from the host's phone.</p>
+      </article>
+      <article class="card reveal">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+        <h3>Gapless</h3>
+        <p>The next song starts on every phone the instant this one ends.</p>
+      </article>
+      <article class="card reveal">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></span>
+        <h3>Late? Jump right in</h3>
+        <p>Join mid-song and your phone joins in on the exact beat.</p>
+      </article>
+      <article class="card reveal">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 8h10M18 8h2M4 16h2M10 16h10"/><circle cx="16" cy="8" r="2"/><circle cx="8" cy="16" r="2"/></svg></span>
+        <h3>Timing nudge</h3>
+        <p>Bluetooth speaker running late? Nudge that phone by a few milliseconds.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================================ TECH -->
+  <section class="section tech" id="tech">
+    <div class="tech-copy">
+      <p class="label reveal">The sync</p>
+      <h2 class="reveal">Not "roughly together".<br><span class="accent">Exactly together.</span></h2>
+      <ol class="how-list">
+        <li class="reveal"><b>One shared clock.</b> Every phone measures the gap between its clock and the host's, again and again, until it knows it to a fraction of a millisecond.</li>
+        <li class="reveal"><b>Every slice is timestamped.</b> The host cuts the song into 23 ms slices and stamps each with the exact moment it must be heard.</li>
+        <li class="reveal"><b>Every speaker is measured.</b> Android reports when sound actually leaves each speaker, so every phone accounts for its own delay.</li>
+        <li class="reveal"><b>Three seconds in the bank.</b> Audio arrives well before it plays, so a Wi-Fi hiccup never makes a gap. Slight drift is fixed by gently speeding up or slowing down. You won't hear it.</li>
+      </ol>
+    </div>
+    <div class="lanes-wrap reveal">
+      <canvas id="lanes" aria-label="Animation: audio slices arrive at different times on each phone but play at the same moment"></canvas>
+      <p class="lanes-cap">Slices reach each phone at different times, then play at the <span class="accent">same instant</span>.</p>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="stat reveal"><b data-count="0.3" data-dec="1">0.3</b><span>ms clock accuracy<br>on a home Wi-Fi</span></div>
+    <div class="stat reveal"><b data-count="3">3</b><span>seconds of audio<br>buffered ahead</span></div>
+    <div class="stat reveal"><b data-count="0">0</b><span>cloud servers.<br>It's all local</span></div>
+    <div class="stat reveal"><b data-count="1">1</b><span>tap to hand<br>over the party</span></div>
+  </div>
+
+  <!-- ============================================================ SCREENS -->
+  <section class="section screens-sec" id="screens">
+    <p class="label reveal">The app</p>
+    <h2 class="reveal">Simple on purpose.</h2>
+    <div class="screens" id="screens-row">
+      <!-- Home -->
+      <div class="phone phone-static reveal">
+        <div class="screen s-home">
+          <div class="status"><span>9:41</span><span class="sb"></span></div>
+          <div class="wordmark"><span class="logo"><i></i><i></i><i></i></span>syncspeaker</div>
+          <div class="home-copy">
+            <b class="home-h">Every phone.<br><span class="accent">One speaker.</span></b>
+            <span class="muted">Phones on the same Wi-Fi or hotspot play the same song at the same moment.</span>
+          </div>
+          <span class="f-label">YOUR NAME</span>
+          <span class="field">Aman</span>
+          <span class="big-btn">Start a party <i>→</i></span>
+          <span class="big-btn ghost">Join a party <i>→</i></span>
+        </div>
+      </div>
+      <!-- Party (filled by JS clone of the live phone) -->
+      <div class="phone phone-static phone-feature reveal" id="feature-phone"></div>
+      <!-- Invite -->
+      <div class="phone phone-static reveal">
+        <div class="screen s-invite">
+          <div class="status"><span>9:41</span><span class="sb"></span></div>
+          <div class="dim">
+            <b class="p-title">Aman's party</b>
+            <span class="chip"><i></i>4 phones connected ›</span>
+          </div>
+          <div class="sheet">
+            <span class="grab"></span>
+            <b class="sheet-h">Invite friends</b>
+            <div class="istep"><span>1</span>Connect to this phone's hotspot, or the same Wi-Fi</div>
+            <div class="istep"><span>2</span>Open SyncSpeaker and tap Join a party</div>
+            <span class="f-label">IF THE PARTY DOESN'T SHOW UP, ENTER</span>
+            <b class="ip">192.168.43.1</b>
+            <span class="f-label">CONNECTED · 4</span>
+            <div class="conn"><i></i>Riya<span class="mh">Make host</span></div>
+            <div class="conn"><i></i>Kabir<span class="mh">Make host</span></div>
+            <div class="conn"><i></i>Zoya<span class="mh">Make host</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ DOWNLOAD -->
+  <section class="section download" id="download">
+    <div class="dl-card reveal">
+      <div class="dl-glow" aria-hidden="true"></div>
+      <div class="dl-main">
+        <span class="app-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <h2>Get SyncSpeaker</h2>
+        <p class="dl-sub">Free. No ads, no sign-up. Install it on every phone at the party.</p>
+        <a class="btn btn-big" href="/SyncSpeaker-v1.0.apk" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+          Download APK
+        </a>
+        <p class="meta">Version 1.0 · 9.6 MB · Android 8.0 or newer</p>
+      </div>
+      <div class="dl-side">
+        <div class="qr-box">
+          <img src="/qr.svg" alt="QR code to open this page on your phone" width="148" height="148">
+          <span>On a computer? Scan to open this page on your phone.</span>
+        </div>
+        <ol class="install">
+          <li><span>1</span>Download the APK on your phone.</li>
+          <li><span>2</span>Open it. If Android asks, allow your browser to install apps.</li>
+          <li><span>3</span>Android may warn that it's not from the Play Store. Tap <b>Install anyway</b>.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ FAQ -->
+  <section class="section faq" id="faq">
+    <p class="label reveal">FAQ</p>
+    <h2 class="reveal">Questions.</h2>
+    <div class="qa">
+      <details class="reveal"><summary>Does everyone need internet?</summary><p>No. Only the host needs internet, and only to stream songs from links. Guests talk to the host over the local Wi-Fi or hotspot and use no mobile data. Songs stored on the host's phone need no internet at all.</p></details>
+      <details class="reveal"><summary>How close together do the phones play?</summary><p>On the same Wi-Fi, the phones' clocks agree to within about a millisecond. That's far tighter than your ear can tell apart, so it sounds like one speaker. Sound itself takes about 3 ms to cross a metre of air.</p></details>
+      <details class="reveal"><summary>How many phones can join?</summary><p>As many as your Wi-Fi or hotspot can handle. Each guest needs about 1.4 Mbit/s, which any modern router or phone hotspot can easily handle for a full room.</p></details>
+      <details class="reveal"><summary>One phone sounds a little late. Why?</summary><p>Usually it's connected to a Bluetooth speaker or earbuds, which add delay. Use the Timing control on that phone to nudge it by a few milliseconds until it lines up.</p></details>
+      <details class="reveal"><summary>Is there an iPhone version?</summary><p>Not yet. SyncSpeaker is Android only for now.</p></details>
+      <details class="reveal"><summary>Why isn't it on the Play Store?</summary><p>It's a small project shared as a direct download for now. Download the APK from this page and install it. Android will ask you to allow the install once.</p></details>
+      <details class="reveal"><summary>Does it collect my data?</summary><p>No. There are no accounts, analytics or ads. See the <a href="/privacy">privacy policy</a>.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-big" aria-hidden="true">Turn it up.</div>
+  <div class="foot-row">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span>syncspeaker</a>
+    <nav><a href="#download">Download</a><a href="/privacy">Privacy</a><a href="#faq">FAQ</a></nav>
+    <span class="muted">Made for friends with no speaker.</span>
+  </div>
+</footer>
+
+<!-- One live phone. JS clones it for the stage and the screens row. -->
+<template id="phone-tpl">
+  <div class="phone">
+    <span class="ring" aria-hidden="true"></span>
+    <div class="screen">
+      <div class="status"><span>9:41</span><span class="sb"></span></div>
+      <div class="p-head">
+        <div class="p-head-l">
+          <b class="p-title">Aman's party</b>
+          <span class="chip"><i></i><span class="chip-t">4 phones connected ›</span></span>
+        </div>
+        <span class="p-pill">End</span>
+      </div>
+      <div class="art">
+        <span class="sun"></span><span class="stripes"></span>
+        <span class="art-eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="art-t">MIDNIGHT<br>DRIVE</span>
+      </div>
+      <b class="song">Midnight Drive</b>
+      <span class="artist">Neon Avenue</span>
+      <div class="seek"><span class="fill"></span><span class="knob"></span></div>
+      <div class="times"><span class="t-now">1:12</span><span>3:48</span></div>
+      <div class="controls">
+        <svg viewBox="0 0 24 24"><path d="M7 6v12M18 6l-8.5 6 8.5 6z"/></svg>
+        <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5h3v14H8zM13 5h3v14h-3z"/></svg></span>
+        <svg viewBox="0 0 24 24"><path d="M17 6v12M6 6l8.5 6L6 18z"/></svg>
+      </div>
+    </div>
+    <span class="tag"></span>
+  </div>
+</template>
+
+<script src="/app.js" defer></script>
+</body>
+</html>
