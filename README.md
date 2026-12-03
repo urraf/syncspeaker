@@ -3,7 +3,7 @@
 Turn every phone into one loud speaker. One phone hosts, the others join over the same
 Wi-Fi or the host's hotspot, and all of them play the same song at the same moment.
 
-**Website and download:** https://syncspeaker.vercel.app
+**Website and download:** https://syncspeaker.nahraf.tech
 
 - **Music sources:** YouTube (search or paste a link, no ads) and songs saved on the host phone.
 - **Streaming:** playback starts in about a second; nothing is downloaded up front.
