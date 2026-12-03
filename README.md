@@ -3,6 +3,8 @@
 Turn every phone into one loud speaker. One phone hosts, the others join over the same
 Wi-Fi or the host's hotspot, and all of them play the same song at the same moment.
 
+**Website and download:** https://syncspeaker.vercel.app
+
 - **Music sources:** YouTube (search or paste a link, no ads) and songs saved on the host phone.
 - **Streaming:** playback starts in about a second; nothing is downloaded up front.
 - **Local only:** phones talk to each other only over the local network. Only the host needs
@@ -52,6 +54,15 @@ adb install -r dist/SyncSpeaker-v1.0.apk
 | YouTube search and progressive download through NewPipeExtractor | `host/YouTube.kt`, `host/GrowingDownload.kt` |
 
 Ports: UDP 45454 (discovery), UDP 45455 (clock), TCP 45456 (audio).
+
+## Website
+
+The site in [website/](website/) is plain HTML, CSS and JS (no build step), deployed to Vercel:
+
+```
+cp dist/SyncSpeaker-v1.0.apk website/
+cd website && npx vercel deploy --prod
+```
 
 ## Tests
 

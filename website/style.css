@@ -452,6 +452,10 @@ details p a { color: var(--accent); text-decoration: underline; text-underline-o
   .stage .phone[data-i="2"] { --x: 118px; --s: .78; }
   .bento { grid-template-columns: 1fr; }
   .card-share, .card-handover { grid-column: auto; }
+  .bento .card:not(.card-share):not(.card-handover) { display: grid; grid-template-columns: 46px 1fr; column-gap: 16px; padding: 20px; }
+  .bento .card:not(.card-share):not(.card-handover) .ic { grid-row: span 2; margin: 0; }
+  .bento .card:not(.card-share):not(.card-handover) h3 { font-size: 19px; margin: 2px 0 4px; }
+  #lanes { height: 300px; }
   .btn-big, .btn-ghost { width: 100%; justify-content: center; }
   .qr-box { display: none; }
   .phone .tag { font-size: 13px; }
