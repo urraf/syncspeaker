@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- three equalizer bars, same mark as in the app -->
+    <path android:fillColor="#D4FF3F" android:pathData="M36,58a4,4 0 0,1 8,0v14a4,4 0 0,1 -8,0z" />
+    <path android:fillColor="#D4FF3F" android:pathData="M50,36a4,4 0 0,1 8,0v36a4,4 0 0,1 -8,0z" />
+    <path android:fillColor="#D4FF3F" android:pathData="M64,48a4,4 0 0,1 8,0v24a4,4 0 0,1 -8,0z" />
+</vector>

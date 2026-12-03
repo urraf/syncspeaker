@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+.kotlin/
+dist/
+# website: the APK is copied in at deploy time, not committed
+website/*.apk
+.vercel/
